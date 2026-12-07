@@ -1,0 +1,8 @@
+{
+  "name": "Bickyz CloudStream Extensions",
+  "description": "Personal CloudStream extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/bickyz/cloudstream/builds/plugins.json"
+  ]
+}
