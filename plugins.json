@@ -1,0 +1,22 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+        "fileHash": "sha256-f6b4c7b74b3549551f9adf52dea77d85efa70a85fd4db7a1e32ca667c57a3128",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/bickyz/cloudstream",
+        "fileSize": 18652,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "bickyz"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "ArchiveOrgProvider",
+        "description": "Public-domain feature films from the Internet Archive (archive.org)",
+        "url": "https://raw.githubusercontent.com/bickyz/cloudstream/builds/ArchiveOrgProvider.cs3",
+        "name": "ArchiveOrgProvider"
+    }
+]
